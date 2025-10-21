@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+
+members = [
+  "epoxy2",
+  "gtk4-vulkan",
+]
+
+[workspace.dependencies]
+bytemuck = "1.24.*"
+gdk4 = "0.10.*"
+gl_generator = { version = "0.14.*", features = ["unstable_generator_utils"] }
+gtk4 = "0.10.*"
+libc = "0.2.*"
+libloading = "0.8.*"
+pkg-config = "0.3.*"
+smallvec = "1.15.*"
+vulkano = "0.35.*"
+vulkano-shaders = "0.35.*"

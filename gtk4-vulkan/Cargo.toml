@@ -1,0 +1,15 @@
+[package]
+name = "gtk4-vulkan"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+bytemuck = { workspace = true }
+epoxy2 = { path = "../epoxy2" }
+libloading = { workspace = true }
+gtk4 = { workspace = true }
+gdk4 = { workspace = true }
+smallvec = { workspace = true }
+vulkano = { workspace = true }
+vulkano-shaders = { workspace = true }

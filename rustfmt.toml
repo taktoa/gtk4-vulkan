@@ -1,0 +1,8 @@
+wrap_comments = false
+edition = "2024"
+format_code_in_doc_comments = true
+imports_granularity = "Item"
+group_imports = "StdExternalCrate"
+overflow_delimited_expr = true
+tab_spaces = 2
+fn_single_line = true
